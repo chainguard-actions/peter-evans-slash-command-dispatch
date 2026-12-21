@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "slash-command-dispatch",
-  "version": "",
-  "url": "https://github.com/peter-evans/slash-command-dispatch"
+  "version": "v5.0.3",
+  "commit_sha": "bd8f7821bf5a9bd2298333307f9068097c44dcb0",
+  "url": "https://github.com/peter-evans/slash-command-dispatch",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/slash-command-dispatch/v5.0.3/sha256-8bca742f086811ac68f3c5e289793868c4254e32101ac72799f5b3d635dc2af7.tar.gz",
+    "sha256": "8bca742f086811ac68f3c5e289793868c4254e32101ac72799f5b3d635dc2af7",
+    "size_bytes": 316211
+  }
 }
