@@ -9,6 +9,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | Version | Tag | Upstream commit | Hardening report |
 |---------|-----|-----------------|------------------|
 | v5.0.2 | [`v5.0.2`](https://github.com/chainguard-actions/peter-evans-slash-command-dispatch/tree/v5.0.2) | [`9bdcd79`](https://github.com/peter-evans/slash-command-dispatch/commit/9bdcd7914ec1b75590b790b844aa3b8eee7c683a) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-slash-command-dispatch/blob/v5.0.2/HARDENING.md) |
+| v5.0.3 | [`v5.0.3`](https://github.com/chainguard-actions/peter-evans-slash-command-dispatch/tree/v5.0.3) | [`bd8f782`](https://github.com/peter-evans/slash-command-dispatch/commit/bd8f7821bf5a9bd2298333307f9068097c44dcb0) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-slash-command-dispatch/blob/v5.0.3/HARDENING.md) |
 
 ## Privacy
 
